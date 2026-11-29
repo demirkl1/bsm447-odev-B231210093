@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "bsm447-odev-b231210093",
+    "name": "F1 Takımlar 2024",
     "slug": "bsm447-odev-b231210093",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,8 +10,9 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.demirkl1.bsm447odev",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#15151E",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
