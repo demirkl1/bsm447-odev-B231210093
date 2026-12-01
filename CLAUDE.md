@@ -2,6 +2,7 @@
 
 # BSM447 Dönem Ödevi — F1 2024 Takımlar Puan Durumu
 
+> **Güncel durum, commit takvimi ve yapılacaklar için `TODO.md` dosyasını oku — yeni oturumda ilk iş.**
 > Bu dosya projenin yol haritasıdır. Kaynak: `~/Downloads/BSM447_Donem_Odevi.pdf` (18 sayfa).
 > **Bu dosyadaki ödev şartları, AGENTS.md'deki genel Expo önerileriyle çelişirse bu dosya geçerlidir.**
 
