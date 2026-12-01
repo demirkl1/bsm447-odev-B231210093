@@ -19,14 +19,15 @@ Kodun yaklaşık %90'ı bitti. GitHub: https://github.com/demirkl1/bsm447-odev-B
 | 7 | 27 Kas | `2d2f67e` Kaydedilenler ekranı ve silerken onay (ek kural 4) eklendi |
 | 8 | 29 Kas | `e792de1` Uygulama adı ve simgesi güncellendi |
 | 9 | 30 Kas | `b52df14` EAS APK derleme ayarları ve README taslağı eklendi |
-| 10 | 1 Ara | Yapılacaklar listesi (TODO.md) eklendi |
+| 10 | 1 Ara | `a23f17e` Yapılacaklar listesi (TODO.md) eklendi |
 
 ### Bilgisayarda hazır, commit bekleyen iş → sonraki günlerin commit planı
 Her gün **yalnızca o günün dosyalarını** `git add` ile ekle. Commit'ten önce `git stash push --keep-index --include-untracked` yapıp `npx expo export --platform android` ile commit'lenecek hâlin derlendiğini kontrol et, sonra `git stash pop` ile geri al.
 
 | Gün | Dosyalar | Commit mesajı |
 |---|---|---|
-| 11 | `README.md` (ekran görüntüleri, APK linki, ekran kaydı) | `README'ye ekran görüntüleri ve APK bağlantısı eklendi` |
+| — | 1 Ara (2. push, kullanıcı istedi) | Expo 58.1 sürümüne güncellendi, expo-doctor 20/20 — yazılım tamam |
+| 11 | `README.md` (ekran görüntüleri `docs/screenshots/`, APK linki, ekran kaydı) | `README'ye ekran görüntüleri ve APK bağlantısı eklendi` |
 | 12+ | Ek 3 provasında çıkan düzeltmeler | işi anlatan mesaj |
 
 10 gün şartı 1 Aralık'ta tamamlandı; sonraki commit'ler yine günde en fazla bir tane.
@@ -54,6 +55,10 @@ Her gün **yalnızca o günün dosyalarını** `git add` ile ekle. Commit'ten ö
 - [ ] İsteğe bağlı: uyruğu Türkçe göstermek (British → İngiliz). Konu kartı bunu istemiyor.
 
 ## Teslim
+- [x] 1 Ara: Ödev dokümanı yeniden kontrol edildi (aynı sürüm). Bütün şartlar kodda karşılanıyor. API çalışıyor, depo PUBLIC, 10 farklı günde commit var.
+- [x] Ek 3 prova rehberi: `~/Desktop/BSM447_Prova_Rehberi.md` (repo dışında).
+- [ ] Zip (README bitince, son commit'ten sonra). Proje klasörünün bir üstünde çalıştır:
+  `cd ~/Desktop && zip -r B231210093_BSM447.zip bsm447-odev-b231210093 -x '*/node_modules/*' '*/.expo/*' '*/.git/*' '*/dist/*' '*.DS_Store'`
 - [ ] `npx expo-doctor` temiz (24 Kas itibarıyla 20/20).
 - [ ] OBİS: `B231210093_BSM447.zip`. İçinde `node_modules` ve `.expo` **olmamalı**. **Son tarih 15 Aralık 2026 Salı 23.59.**
 - [ ] **Kontrol günü 17 Aralık 2026 Perşembe.** Yanında telefon (APK kurulu), VS Code'da açık proje ve şarj aleti olmalı. Telefon ve bilgisayar aynı ağda olmalı, olmazsa `npx expo start --tunnel`.
