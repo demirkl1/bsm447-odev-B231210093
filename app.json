@@ -23,6 +23,12 @@
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "fbacfb9a-4988-4fb4-983f-e85727a90ea0"
+      }
+    },
+    "owner": "demirkl1"
   }
 }

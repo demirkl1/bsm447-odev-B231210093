@@ -32,5 +32,5 @@ APK derlemesi: `npx eas-cli@latest build -p android --profile preview`
 _Eklenecek: Liste, Detay, Kaydedilenler._
 
 ## Bağlantılar
-- APK: _eklenecek_
+- APK: [F1-Takimlar-2024.apk](https://github.com/demirkl1/bsm447-odev-B231210093/releases/download/v1.0.0/F1-Takimlar-2024.apk) (GitHub Release v1.0.0) · [EAS derleme sayfası](https://expo.dev/accounts/demirkl1/projects/bsm447-odev-b231210093/builds/bb5c8e4a-f8f5-4b7b-8b50-cb61d9d68e29)
 - Ekran kaydı (≤1 dk): _eklenecek_
